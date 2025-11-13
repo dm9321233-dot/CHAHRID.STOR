@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f7;
+  --foreground: #2c1810;
+  --moroccan-burgundy: #8b1538;
+  --moroccan-gold: #d4af37;
+  --moroccan-emerald: #0f6b5c;
+  --moroccan-blue: #1e3a8a;
+  --moroccan-terracotta: #c65d3b;
+  --moroccan-cream: #f5f1e8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  --color-moroccan-burgundy: var(--moroccan-burgundy);
+  --color-moroccan-gold: var(--moroccan-gold);
+  --color-moroccan-emerald: var(--moroccan-emerald);
+  --color-moroccan-blue: var(--moroccan-blue);
+  --color-moroccan-terracotta: var(--moroccan-terracotta);
+  --color-moroccan-cream: var(--moroccan-cream);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
