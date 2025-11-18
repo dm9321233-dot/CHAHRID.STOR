@@ -1,0 +1,19 @@
+{
+  "name": "3d-mobile-game",
+  "version": "1.0.0",
+  "description": "لعبة ثلاثية الأبعاد للهاتف - مغامرة الفضاء",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "game",
+    "3d",
+    "mobile",
+    "threejs",
+    "arabic"
+  ],
+  "author": "",
+  "license": "MIT"
+}
